@@ -1,17 +1,17 @@
-# SMS Spam Detection using Naive Bayes
+# SMS Spam Detection using Naive Bayes!
 
 This project detects whether an SMS message is spam or not using a Naive Bayes classifier.
 
-## Tech Stack
+## Tech Stack!
 - Python
 - Scikit-learn
 - Streamlit
 
-## Algorithm
+## Algorithm!
 - Multinomial Naive Bayes
 - TF-IDF Vectorization
 
-## How to Run
+## How to Run!
 1. Install dependencies  
    pip install -r requirements.txt
 
