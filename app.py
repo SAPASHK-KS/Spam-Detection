@@ -1,7 +1,8 @@
 import streamlit as st
 import pickle
 
-# Load model and vectorizer
+# Load model and vectorizer!
+
 model = pickle.load(open("model.pkl", "rb"))
 vectorizer = pickle.load(open("vectorizer.pkl", "rb"))
 
@@ -10,7 +11,7 @@ st.set_page_config(page_title="Spam Detector", layout="centered")
 st.title("SMS Spam Detection")
 st.write("Naive Bayes Classifier")
 
-# User input
+# User input!
 message = st.text_area("Enter SMS Message")
 
 if st.button("Check Message"):
